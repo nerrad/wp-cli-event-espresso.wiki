@@ -4,9 +4,11 @@ If you are not familiar with `WP_CLI` then [head on over here first](https://wp-
 
 Before you get started with this package its important to note that it requires Event Espresso to be installed (and active) on the WordPress site you are running these commands in the context of.  If you don't already have Event Espresso installed, no worries, here's a command to get you going.
 
+```shell
+wp plugin install https://github.com/eventespresso/event-espresso-core/archive/master.zip --activate
 ```
-wp plugin install git@github.com:eventespresso/event-espresso-core.git --activate
-```
+
+> Note: in the example above we're using the master branch, but you can do the same from a release tag or specific branch as well.
 
 Here's a list of commands available to you.  Each main command is its own page and subcommands will be listed on that page.
 
