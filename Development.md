@@ -6,6 +6,6 @@ Topics to consider:
 - Anatomy of an EE Command
      - Scaffold Command
 - Anatomy of an EE Component
+     - Anatomy of a Component Type
+          - Scaffold Component
 - Anatomy of a File Generator.
-- Anatomy of a Component Type
-     - Scaffold Component
