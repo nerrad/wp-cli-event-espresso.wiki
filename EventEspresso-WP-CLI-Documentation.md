@@ -3,11 +3,7 @@ This contains the documentation for the Event Espresso wp-cli package.
 > Note this is a work in progress.
 
 
-Currently this documentation is divided into three main sections:
-
-## Installation
-
-How to get this package setup!
+Currently this documentation is divided into two main sections:
 
 ## Usage
 
