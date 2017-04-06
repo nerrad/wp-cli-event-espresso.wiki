@@ -5,7 +5,7 @@
 
 Currently this documentation is divided into two main sections:
 
-## Usage
+## [Usage](https://github.com/nerrad/wp-cli-event-espresso/wiki/Usage)
 
 What commands are available?  How do you use them?
 
