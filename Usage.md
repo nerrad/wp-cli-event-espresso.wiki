@@ -2,6 +2,12 @@ If you haven't yet, you can read more about installing this package via the [REA
 
 If you are not familiar with `WP_CLI` then [head on over here first](https://wp-cli.org).
 
+Before you get started with this package its important to note that it requires Event Espresso to be installed (and active) on the WordPress site you are running these commands in the context of.  If you don't already have Event Espresso installed, no worries, here's a command to get you going.
+
+```
+wp plugin install git@github.com:eventespresso/event-espresso-core.git --activate
+```
+
 Here's a list of commands available to you.  Each main command is its own page and subcommands will be listed on that page.
 
 | Command | Subcommands | About
