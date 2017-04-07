@@ -47,7 +47,7 @@ wp ee scaffold addon my-addon-slug --addon_title="My Great EE Addon"
 All the arguments below are flags that don't have a value but their presence indicates you want the corresponding action.  So for example to use the `skip_tests` flag you'd do something like this:
 
 ```shell
-wp ee scaffold addon my-new-addon --skip-tests
+wp ee scaffold addon my-new-addon --skip_tests
 ```
 
 | Flag | Description|
