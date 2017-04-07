@@ -21,7 +21,7 @@ These arguments aren't required as there will be defaults used.  However, it mea
 The number of arguments here can be intimidating, fortunately `wp-cli` has the ability to prompt you for values.  You can add the `--prompt` flag when executing this command and you'll be prompted for what you want to add to each value.  For example:
 
 ```
-wp ee scaffold addon
+wp ee scaffold addon --prompt
 ```
 
 ### Associative Arguments
