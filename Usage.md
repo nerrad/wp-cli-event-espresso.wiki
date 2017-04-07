@@ -14,5 +14,5 @@ Here's a list of commands available to you.  Each main command is its own page a
 
 | Command | Subcommands | About
 |--------|------------|---------|
-`wp ee scaffold` | addon | Generates a scaffold for an EE addon.
+`wp ee scaffold` | [addon](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold) | Generates a scaffold for an EE addon.
 |  | admin_pages | Generates the scaffold for EE Add-on Admin Pages.
