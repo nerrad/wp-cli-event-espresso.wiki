@@ -1,7 +1,5 @@
 # EventEspresso WP CLI Documentation
 
-> Note this is a work in progress.
-
 
 Currently this documentation is divided into two main sections:
 
