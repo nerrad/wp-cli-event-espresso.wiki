@@ -48,4 +48,4 @@ Any other component that would be a scaffold type component would do the same as
 
 ## Component Type
 
-One of the entities that helps the ComponentManager parse and invoke discovered components correctly is the `\Nerrad\WPCLI\EE\ComponentType` class. The class uses/exposes constants to define types (eg `\Nerrad\WPCLI\EE\ComponentType::SCAFFOLD`.  The component manager uses the methods in this class to correctly invoke component methods according to their type for any base command that interacts with components.
+One of the entities that helps the ComponentManager parse and invoke discovered components correctly is the `\Nerrad\WPCLI\EE\ComponentType` class. The class uses/exposes constants to define types (eg `\Nerrad\WPCLI\EE\ComponentType::SCAFFOLD`).  The component manager uses the methods in this class to correctly invoke component methods according to their type for any base command that interacts with components.
