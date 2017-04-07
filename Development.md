@@ -8,7 +8,7 @@ The package has a main class namespaced as `Nerrad\WPCLI\EE\Loader` that has the
 2. Loading each discovered command class.
 3. Invoking the base command `command` method which takes care of registering the command (and any subcommands) with `WP_CLI`
 
-Classes and Logic is organized into the following structure:
+Classes and Logic are organized into the following structure:
 
 ## Base Commands
 
