@@ -1,4 +1,4 @@
-Developing additional commands and subcommands for this package is designed to be as straightforward as possible.  
+Developing additional commands and subcommands for this package is intended to be straightforward.  This gives a general overview of the structure.
 
 ## Overall structure/architecture.
 
