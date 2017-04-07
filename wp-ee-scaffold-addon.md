@@ -1,4 +1,4 @@
-## Subcommand for [`wp ee scaffold`](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold)
+This is a **subcommand** for [`wp ee scaffold`](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold).
 
 This subcommand generates the files and code for an entire add-on scaffold.
 
