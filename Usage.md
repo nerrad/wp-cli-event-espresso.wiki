@@ -17,4 +17,5 @@ Here's a list of commands available to you.  Each main command is its own page a
 [`wp ee scaffold`](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold) | [addon](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold) | Generates a scaffold for an EE addon.
 |  | [admin_pages](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-admin_pages) | Generates the scaffold for EE Add-on Admin Pages.
 |  | [config](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-config) | Generates the scaffold for the EE Add-on config class.
+|  | [module](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-module) | Generates the scaffold for the EE Add-on modules.
 | [`wp ee reset`](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-reset) |  | This performs a variety of different types of resets on Event Espresso data and state.
