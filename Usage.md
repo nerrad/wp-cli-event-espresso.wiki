@@ -12,7 +12,7 @@ wp plugin install https://github.com/eventespresso/event-espresso-core/archive/m
 
 Here's a list of commands available to you.  Each main command is its own page and subcommands will be listed on that page.
 
-| Command          | Subcommands | About
+| Command &nbsp;&nbsp;&nbsp;| Subcommands | About
 |--------|------------|---------|
 [`wp ee scaffold`](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold) | [addon](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold) | Generates a scaffold for an EE addon.
 |  | [admin_pages](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-admin_pages) | Generates the scaffold for EE Add-on Admin Pages.
