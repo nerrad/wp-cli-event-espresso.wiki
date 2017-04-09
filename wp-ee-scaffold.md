@@ -4,8 +4,6 @@ You can read more about the Event Espresso Add-on api [here](https://github.com/
 
 In order to use this command you need to include one of the following subcommands:
 
-> Note: currently the number of available subcommands is limited as they are still being built out.
-
 | Subcommand | Usage | Description|
 |------------|-------|------------|
 `addon` | `wp ee scaffold addon slug-for-your-addon` | Generates the files and code for an entire add-on scaffold.
