@@ -6,6 +6,7 @@
      * [addon](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-addon)
      * [admin_pages](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-admin_pages)
      * [config](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-config)
+     * [module](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-module)
 * [wp ee reset](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-reset)
 
 ## [Development](https://github.com/nerrad/wp-cli-event-espresso/wiki/Development)
