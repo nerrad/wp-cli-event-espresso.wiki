@@ -66,5 +66,8 @@ Component arguments are registered the same as associative arguments
 | component | argument | Description|
 |-----------|----------|------------|
 | Admin | `admin_pages`| A comma delimited list of slugs you want to serve as the base for building the admin pages scaffold for the add-on.
+| Module | `module` | A comma delimited list of slugs you want to serve as the base for building a scaffold for modules in the add-on.
+| Widget | `widget` | a comma delimited list of slugs you want to serve as the base for building a scaffold for widgets implemented by the add-on.
+| Shortcode | `shortcode` | a comma delimited list of slugs you want to serve as the base for building a scaffold for shortcodes implemented by the add-on.
 
 
