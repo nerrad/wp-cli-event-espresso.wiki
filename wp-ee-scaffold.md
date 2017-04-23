@@ -9,6 +9,7 @@ In order to use this command you need to include one of the following subcommand
 `addon` | `wp ee scaffold addon slug-for-your-addon` | Generates the files and code for an entire add-on scaffold.
 `admin_pages` | `wp ee scaffold admin_pages slug-for-your-addon` | Generates the files and code for admin pages to add to an already existing `eea-slug-for-your-addon` EE add-on.
 `config` | `wp ee scaffold config slug-for-your-addon` | Generates the files and code for the config class for an already existing `eea-slug-for-your-addon` EE add-on.
+`tests` | `wp ee scaffold tests slug-for-your-addon` | Generates the tests boilerplate for an already existing `eea-slug-for-your-addon` EE add-on.
 `module` | `wp ee scaffold module slug-for-your-addon` | Generates the files and code for the modules on an already existing `eea-slug-for-your-addon` EE add-on.
 `widget` | `wp ee scaffold widget slug-for-your-addon` | Generates the files and code for the widgets on an already existing `eea-slug-for-your-addon` EE add-on.
 `shortcode` | `wp ee scaffold shortcode slug-for-your-addon` | Generates the files and code for the shortcodes on an already existing `eea-slug-for-your-addon` EE add-on.
