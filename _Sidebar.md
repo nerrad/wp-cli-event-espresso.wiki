@@ -6,6 +6,7 @@
      * [addon](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-addon)
      * [admin_pages](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-admin_pages)
      * [config](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-config)
+     * [tests](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-tests)
      * [module](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-module)
      * [widget](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-widget)
      * [shortcode](https://github.com/nerrad/wp-cli-event-espresso/wiki/wp-ee-scaffold-shortcode)
